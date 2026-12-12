@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="258.5" height="78.5" viewBox="0 0 258.5 78.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="assignment-card-document">
+<path id="Vector" d="M245.5 10.5H17.5C10.3203 10.5 4.5 16.3203 4.5 23.5V65.5C4.5 72.6797 10.3203 78.5 17.5 78.5H245.5C252.68 78.5 258.5 72.6797 258.5 65.5V23.5C258.5 16.3203 252.68 10.5 245.5 10.5Z" fill="#252333" fill-opacity="0.06"/>
+<path id="Vector_2" d="M243.5 7.5H15.5C8.87258 7.5 3.5 12.8726 3.5 19.5V60.5C3.5 67.1274 8.87258 72.5 15.5 72.5H243.5C250.127 72.5 255.5 67.1274 255.5 60.5V19.5C255.5 12.8726 250.127 7.5 243.5 7.5Z" fill="#7047EB" fill-opacity="0.12"/>
+<path id="Vector_3" d="M243.5 0.5H11.5C5.42487 0.5 0.5 5.42487 0.5 11.5V53.5C0.5 59.5751 5.42487 64.5 11.5 64.5H243.5C249.575 64.5 254.5 59.5751 254.5 53.5V11.5C254.5 5.42487 249.575 0.5 243.5 0.5Z" fill="url(#paint0_linear_0_84)" stroke="#EEE9FF"/>
+<path id="Vector_4" d="M12.5 1.5H242.5C248.5 1.5 253.5 6.5 253.5 12.5" stroke="white"/>
+<path id="Vector_5" d="M44.5 13.5H24.5C19.5294 13.5 15.5 17.5294 15.5 22.5V42.5C15.5 47.4706 19.5294 51.5 24.5 51.5H44.5C49.4706 51.5 53.5 47.4706 53.5 42.5V22.5C53.5 17.5294 49.4706 13.5 44.5 13.5Z" fill="#EEE9FF"/>
+<path id="Vector_6" d="M27.5 21.5H36.5L42.5 27.5V43.5H27.5V21.5Z" fill="white" stroke-width="1.4" stroke-linejoin="round" stroke="#7047EB"/>
+<path id="Vector_7" d="M36.5 21.5V27.5H42.5M31.5 32.5H38.5M31.5 36.5H36.5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke="#7047EB"/>
+<path id="Vector_8" d="M177.5 20.5H69.5C67.8431 20.5 66.5 21.8431 66.5 23.5C66.5 25.1569 67.8431 26.5 69.5 26.5H177.5C179.157 26.5 180.5 25.1569 180.5 23.5C180.5 21.8431 179.157 20.5 177.5 20.5Z" fill="#252333" fill-opacity="0.7"/>
+<path id="Vector_9" d="M141 35.5H69C67.6193 35.5 66.5 36.6193 66.5 38C66.5 39.3807 67.6193 40.5 69 40.5H141C142.381 40.5 143.5 39.3807 143.5 38C143.5 36.6193 142.381 35.5 141 35.5Z" fill="#777485" fill-opacity="0.4"/>
+<path id="Vector_10" d="M229 23.5H215C210.306 23.5 206.5 27.3056 206.5 32C206.5 36.6944 210.306 40.5 215 40.5H229C233.694 40.5 237.5 36.6944 237.5 32C237.5 27.3056 233.694 23.5 229 23.5Z" fill="#7047EB" fill-opacity="0.13"/>
+<path id="Vector_11" d="M222 35C223.657 35 225 33.6569 225 32C225 30.3431 223.657 29 222 29C220.343 29 219 30.3431 219 32C219 33.6569 220.343 35 222 35Z" fill="#7047EB"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_84" x1="0.5" y1="0.5" x2="30.8266" y2="120.859" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#EEE9FF"/>
+</linearGradient>
+</defs>
+</svg>

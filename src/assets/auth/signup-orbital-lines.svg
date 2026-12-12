@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="624" height="550" viewBox="0 0 624 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Soft orbital lines" clip-path="url(#clip0_0_131)">
+<path id="Vector" d="M612.513 129.283C651.492 209.202 553.919 336.99 394.578 414.706C235.236 492.422 74.4661 490.636 35.4871 410.717C-3.49191 330.798 94.081 203.01 253.422 125.294C412.764 47.5782 573.534 49.364 612.513 129.283Z" stroke="white" stroke-opacity="0.31"/>
+<path id="Vector_2" d="M643.072 114.378C689.556 209.685 584.386 356.621 408.167 442.568C231.949 528.516 51.4124 520.929 4.92812 425.622C-41.5562 330.315 63.6142 183.379 239.833 97.4315C416.051 11.484 596.588 19.0713 643.072 114.378Z" stroke="white" stroke-opacity="0.19"/>
+</g>
+<defs>
+<clipPath id="clip0_0_131">
+<rect width="624" height="550" fill="white"/>
+</clipPath>
+</defs>
+</svg>
